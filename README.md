@@ -14,3 +14,16 @@ King of Trivia fetches 5 random multiple-choice questions from the Open Trivia D
 4. Hit Submit when you're ready to see your score
 5. Correct answers are highlighted in green, wrong picks in red
 6. Click New Quiz to fetch a fresh set of questions and go again
+
+## Tech
+
+React · Vite · [Open Trivia Database API](https://opentdb.com/) · `he` (decodes HTML entities in questions) · `clsx` · `nanoid`
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+No API key needed. Questions come from the public Open Trivia DB.
